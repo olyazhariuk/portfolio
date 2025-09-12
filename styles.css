@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Funnel+Display:wght@300..800&display=swap');
+
+body {
+  font-family: 'Funnel Display', sans-serif;
+  line-height: 1.6;
+  color: #66281f;
+  background-color: #e6e5d5;
+}
+
+h1, h2, h3 {
+  font-family: 'Epunda Slab', serif;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+header {
+  background-color: #994c47;
+  background-size: cover; 
+  background-position: center; 
+  color: #e6e5d5; 
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1, header p {
+  text-shadow: 2px 2px 5px #66281f;
+}
+
+.navbar {
+  display: flex;
+  background-color: #66281f;
+}
+
+.navbar a {
+  color: #e6e5d5;
+  padding: 14px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: #e6e5d5;
+  color: #66281f;
+}
+
+section p {
+  text-align: center;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.about img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.skills, .project, .sight {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px #bfb9a3;
+  margin: 20px;
+  padding: 15px;
+}
+
+.project img, .sight img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.project a {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #66281f;
+  color: #fff;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.project a:hover {
+  background-color: #994c47;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 1rem;
+
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  background: #bfb9a3;
+  color: #66281f;
+  padding: 20px;
+}
+
+footer a {
+  color: #66281f;
+}
+
+@media screen and (min-width: 1025px) {
+  h1 {
+    font-size: 42px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+  body {
+  font-size: 14px;
+  }
+  h1 {
+  font-size: 24px;
+  }
+  h2 {
+  font-size: 18px;
+  }
+  .skills, .project, .sight {
+    margin: 10px;
+    padding: 10px;
+  }
+}
